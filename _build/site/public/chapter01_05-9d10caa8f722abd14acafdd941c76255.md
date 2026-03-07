@@ -1,0 +1,91 @@
+# 1.5: Single Synapse Models
+## 1.5.1: Basic concepts and computational formulas in single synapse models
+* Neuronal communication requires a combination of ***electrical signals*** and ***chemical substances***
+
+* In CNN, a given neuron only synthesizes ***either glutamate or GABA***
+* Therefore, its action on all its connected postsynaptic neurons is uniformly ***depolarizing*** or ***hyperpolarizing***
+
+* ***"Dale's Law"***
+```{prf:definition} Dale's Law
+:label: def-sra
+
+a neuron is either "excitatory" or "inhibitory". ***not both***
+```
+* **The focus of synapse model:** the impact of a presynaptic spike onto a postsynaptic neuronal membrane
+
+* **Transmission latency $\Delta_L$** -> the time taken by all the intermediate step of synapse transmission
+
+---
+
+**Two major respects differentiate various models of single synapses:**
+
+**1. A distinction must be made between *current-based* and *conductance-based* synapse models**
+
+* describe a synaptic current similarly to any other ionic current:
+$$
+\boxed{ I_{syn} = g_{syn} s (V - V_{syn}) } \quad 
+$$
+where:
+* $g_{syn}$: the maximum conductance
+* $s$: a synaptic gating variable that is not activated unless a presynaptic spike
+
+* $V_{syn}$: the reversal potential determines whether a current is depolarizing or hyperpolarizing
+
+   * $V_E = 0\text{ mV}$ for synaptic excitatory mediated by AMPA and NMDA receptors of the transmitter glutamate
+   * $V_I = -70\text{ mV}$ and $-80\text{ mV}$ for synaptic inhibition mediated by the GABA$_A$ and GABA$_B$ receptors of the transmitter GABA
+
+* For a neuron that receives synaptic inputs from $M$ presynaptic neurons, each with a weight $w_i$ and gating variable $s_i$
+
+    $\hookrightarrow$ **the summated synaptic current:**
+
+$$
+\boxed{ I_{syn} = \sum_{i=1}^M w_i s_i (V - V_{syn}) } \quad 
+$$
+
+* A current-based model neglects the dependence on the postsynaptic voltage:
+
+$$
+\boxed{ I_{syn} = \sum_{i=1}^M J_i s_i } \quad 
+$$
+
+where: $J_i$: synaptic weight (with a different unit from $w_i$)
+
+**2. choose how to model the synaptic gating variable $s$** involves a ***tradeoff*** between the desire for ***Mathematical simplicity*** and ***the need for details to capture the synaptic dynamics***
+
+---
+
+
+## 1.5.2: Kick synapses
+
+Start from the **simplest description** of synaptic interaction: **each presynaptic spike causes an instantaneous change ("a kick") in the postsynaptic neurons**
+
+**A presynaptic neuron with a train of spikes at time $t_j, j=1, 2, 3, \dots$ then:**
+
+### ***Current-based***
+$$
+\boxed{
+\begin{aligned}
+\text{the synaptic current: } & I_{syn} = J s &  \\
+& s = \sum_j \delta(t-t_j) & 
+\end{aligned}
+}
+$$
+
+* unit of $J$: electric charge
+
+**If an LIF neuron is initially at rest, and a presynaptic cell fires a single spike at time $t=0$:**
+
+$$
+\boxed{ V(t) = V_L + \frac{J}{C_m} \exp\left(-\frac{t}{\tau_m}\right) H(t) } \quad 
+$$
+where:
+* $H(t)$: Heaviside function $H(t) = \begin{cases} 0 & t<0 \\ 1 & t>0 \end{cases}$
+* $\bar{J} = \frac{J}{C_m}$: an instantaneous kick's size
+
+$\star$ **The impacts of M neuron synapses are *additive*:**
+
+
+### ***Conductance-based***
+
+## 1.5.3: Filter and kinetic models of synaptic transmission
+## 1.5.4: NMDA receptor-mediated synaptic excitation

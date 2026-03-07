@@ -1,4 +1,4 @@
-# Part 0.2: Theory and models in neuroscience
+# 0.2: Theory and models in neuroscience
 
 ## 0.2.1: Theory and models in neuroscience
 Theory and mathematical models in neuroscience should and will play a similar role as **theoretical physics does in physics**. The theory is needed to:

@@ -25,6 +25,8 @@ project:
         - file: chapter01_02.md
         - file: chapter01_03.md
         - file: chapter01_04.md
+        - file: chapter01_05.md
+        - file: chapter01_06.md
 
     #- part: Part 1 - Neurons and Synapses
     #  chapters: 

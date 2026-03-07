@@ -1,4 +1,4 @@
-# Part 0.1: Two basic philosophical questions and Marrian Framework
+# 0.1: Two basic philosophical questions and Marrian Framework
 ## 0.1.1: Two basic philosophical questions
 In computational neuroscience, we need to focus on two kinds of basic philosophical question:
 1. **from a neuroscientific perspective into translating puzzles (e.g. consciousness)**

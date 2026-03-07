@@ -1,6 +1,6 @@
 # About This Compendium
 
-Welcome to my computational neuroscience notebook and mathematical companion for Xiao-Jing Wang's textbook, *Theoretical Neuroscience: Understanding Cognition*. It systematically compiles important differential equations, formulas, models, and their derivation processes in computational neuroscience. This is an active book project. I will update it regularly as I work through the textbook and related research papers. [last updated - 2026/03/01]
+Welcome to my computational neuroscience notebook and mathematical companion for Xiao-Jing Wang's textbook, *Theoretical Neuroscience: Understanding Cognition*. It systematically compiles important differential equations, formulas, models, and their derivation processes in computational neuroscience. This is an active book project. I will update it regularly as I work through the textbook and related research papers. [last updated - 2026/03/08]
 
 ## Core Topics Covered
 

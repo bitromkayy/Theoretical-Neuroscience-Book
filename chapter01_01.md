@@ -1,4 +1,4 @@
-# Part 1.1: Integrate-and-Fire Neuron
+# 1.1: Integrate-and-Fire Neuron
 ## 1.1.1: From neuron anatomy to computational modelling
 According to projections and protein expressions, there are three distinct inhibitory neuron cells (+ a fourth major type):
 1. **PV**
